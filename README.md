@@ -1,2 +1,2 @@
 # LC-GSL
-Our implementation will be made publicly available upon the publication of our paper.
+We declare that the code will be publicly available via its link once the manuscript is published.
